@@ -1,80 +1,80 @@
 {
-    "name": "advancemeai",
-    "version": "0.1.0",
-    "private": true,
-    "scripts": {
-        "dev": "next dev",
-        "build": "next build",
-        "start": "next start",
-        "lint": "eslint .",
-        "test": "jest --passWithNoTests",
-        "test:watch": "jest --watch",
-        "test:coverage": "jest --coverage",
-        "typecheck": "tsc --noEmit"
+  "name": "advancemeai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "jest --passWithNoTests",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.129",
+    "@radix-ui/react-dialog": "^1.3.1",
+    "@radix-ui/react-popover": "^1.3.1",
+    "ai": "^7.1.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "firebase": "^13.4.0",
+    "firebase-admin": "^14.5.1",
+    "lucide-react": "^1.87.0",
+    "next": "^16.5.0",
+    "openai": "^7.69.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@next/eslint-plugin-next": "^16.5.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.16.0",
+    "jest": "^30.5.2",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "ts-jest": "^29.4.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "passWithNoTests": true,
+    "roots": [
+      "<rootDir>/src"
+    ],
+    "testMatch": [
+      "**/*.test.ts",
+      "**/*.test.tsx"
+    ],
+    "moduleNameMapper": {
+      "^@/(.*)$": "<rootDir>/src/$1"
     },
-    "dependencies": {
-        "@ai-sdk/openai": "^4.0.129",
-        "@radix-ui/react-dialog": "^1.3.1",
-        "@radix-ui/react-popover": "^1.3.1",
-        "ai": "^7.1.0",
-        "class-variance-authority": "^0.7.1",
-        "clsx": "^2.1.1",
-        "firebase": "^13.4.0",
-        "firebase-admin": "^14.5.1",
-        "lucide-react": "^1.87.0",
-        "next": "^16.5.0",
-        "openai": "^7.69.0",
-        "react": "^19.3.1",
-        "react-dom": "^19.3.1",
-        "tailwind-merge": "^3.7.3",
-        "zod": "^4.6.7",
-        "zustand": "^5.1.0"
-    },
-    "devDependencies": {
-        "@next/eslint-plugin-next": "^16.5.0",
-        "@tailwindcss/postcss": "^4.3.5",
-        "@types/jest": "^30.0.0",
-        "@types/node": "^24.19.4",
-        "@types/react": "^19.3.3",
-        "@types/react-dom": "^19.3.0",
-        "eslint": "^10.16.0",
-        "jest": "^30.5.2",
-        "postcss": "^8.5.34",
-        "tailwindcss": "^4.3.5",
-        "ts-jest": "^29.4.15",
-        "typescript": "6.0.3",
-        "typescript-eslint": "^8.74.0"
-    },
-    "jest": {
-        "testEnvironment": "node",
-        "passWithNoTests": true,
-        "roots": [
-            "<rootDir>/src"
-        ],
-        "testMatch": [
-            "**/*.test.ts",
-            "**/*.test.tsx"
-        ],
-        "moduleNameMapper": {
-            "^@/(.*)$": "<rootDir>/src/$1"
-        },
-        "transform": {
-            "^.+\\.tsx?$": [
-                "ts-jest",
-                {
-                    "tsconfig": "tsconfig.jest.json"
-                }
-            ]
+    "transform": {
+      "^.+\\.tsx?$": [
+        "ts-jest",
+        {
+          "tsconfig": "tsconfig.jest.json"
         }
-    },
-    "overrides": {
-        "form-data": ">=4.0.5",
-        "uuid": "11.1.1",
-        "@grpc/grpc-js": ">=1.13.6",
-        "glob": "14.0.3",
-        "minimatch": "11.0.4",
-        "jwks-rsa": {
-            "jose": "5.10.0"
-        }
+      ]
     }
+  },
+  "overrides": {
+    "form-data": ">=4.0.5",
+    "uuid": "11.1.1",
+    "@grpc/grpc-js": "^1.14.7",
+    "glob": "14.0.7",
+    "minimatch": "11.0.10",
+    "jwks-rsa": {
+      "jose": "5.10.0"
+    }
+  }
 }
