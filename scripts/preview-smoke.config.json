@@ -1,0 +1,27 @@
+{
+  "session": {
+    "path": "/api/auth/session",
+    "body": {
+      "idToken": "{{ID_TOKEN}}"
+    },
+    "headers": {
+      "x-advanceme-session": "1"
+    }
+  },
+  "checks": [
+    {
+      "path": "/api/auth/session",
+      "method": "POST",
+      "body": {
+        "idToken": "{{ID_TOKEN}}"
+      },
+      "headers": {
+        "x-advanceme-session": "1"
+      },
+      "expect": [
+        200
+      ],
+      "signedOut": false
+    }
+  ]
+}
