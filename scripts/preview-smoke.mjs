@@ -23,8 +23,7 @@ function finish() {
   const lines = results.map((r) => `${r.ok ? "PASS" : "FAIL"} ${r.kind} ${r.name}: ${r.detail}`);
   if (signedIn === 0) fail("no signed-in checks passed");
   const summary = [`## Preview smoke (signed in)`, `Target: ${base || "(none)"}`, `Signed-in checks passed: ${signedIn}`, "", ...lines.map((l) => `- ${l}`)].join("\n");
-  console.log(summary);
-  console.log(`SIGNED_IN_CHECKS_PASSED=${signedIn}`);
+  process.stdout.write(`${summary}\nSIGNED_IN_CHECKS_PASSED=${signedIn}\n`);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + "\n");
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `signed_in=${signedIn}\nresult=${failed ? "failure" : "success"}\n`);
   process.exit(failed ? 1 : 0);
